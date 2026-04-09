@@ -1,0 +1,17 @@
+{
+  "name": "claude-to-obsidian",
+  "version": "0.1.0",
+  "description": "Save Claude Code sessions to your Obsidian vault automatically",
+  "main": "src/index.js",
+  "bin": {
+    "claude-to-obsidian": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": ["claude", "obsidian", "claude-code", "notes", "session-tracker"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
